@@ -1,0 +1,10 @@
+{
+  "site_status": "normal",
+  "record_time": "--",
+  "worker_count": null,
+  "camera_count": null,
+  "can_view_cameras": false,
+  "temperature_c": null,
+  "today_event_count": null,
+  "latest_events": null
+}

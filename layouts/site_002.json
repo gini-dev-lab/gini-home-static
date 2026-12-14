@@ -1,0 +1,8 @@
+{
+  "site_id": "site_002",
+  "blocks": [
+    { "id": "event_list", "max_items": 3 },
+    { "id": "site_status", "show_scan_button": false },
+    { "id": "stat_grid", "items": ["stat_events", "stat_workers"] }
+  ]
+}
