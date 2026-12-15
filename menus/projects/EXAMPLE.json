@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "home",
+      "title": "首頁",
+      "icon": "dashboard",
+      "type": "native",
+      "destination": "/home"
+    },
+    {
+      "id": "weather",
+      "title": "氣象站資訊",
+      "icon": "sunny",
+      "type": "native",
+      "destination": "/weather"
+    },
+    {
+      "id": "logout",
+      "title": "登出",
+      "icon": "logout",
+      "type": "native",
+      "destination": "logout"
+    }
+  ]
+}

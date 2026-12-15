@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "items": [
+    {"id": "home", "title": "首頁", "icon": "dashboard", "type": "native", "destination": "/home"},
+    {"id": "current_location", "title": "目前位置", "icon": "my_location", "type": "native", "destination": "/current-location"},
+    {"id": "work_area", "title": "工作區域", "icon": "workspaces", "type": "native", "destination": "/work-area"},
+    {"id": "personnel_position", "title": "人員位置", "icon": "groups", "type": "native", "destination": "/personnel-position"},
+    {"id": "personnel_vitals", "title": "人員體徵", "icon": "dashboard_customize", "type": "native", "destination": "/home"},
+    {"id": "stream", "title": "監視器畫面", "icon": "videocam", "type": "native", "destination": "/stream"},
+    {"id": "weather", "title": "氣象站資訊", "icon": "sunny", "type": "native", "destination": "/weather"},
+    {"id": "gas", "title": "氣體偵測器", "icon": "cloud", "type": "native", "destination": "/gas"},
+    {"id": "water_level", "title": "水位資訊", "icon": "water_drop", "type": "native", "destination": "/water-level"},
+    {"id": "face_registration", "title": "人臉註冊", "icon": "face", "type": "native", "destination": "/face-registration"},
+    {"id": "admin_divider"},
+    {"id": "sensors", "title": "本機事件紀錄", "icon": "screen_rotation", "type": "native", "destination": "/sensors"},
+    {"id": "beacon", "title": "無GPS定位測試", "icon": "location_on", "type": "native", "destination": "/beacon"},
+    {"id": "geofence_test", "title": "地理圍欄測試", "icon": "location_searching", "type": "native", "destination": "/geofence-test"},
+    {"id": "client_info", "title": "用戶資訊", "icon": "info", "type": "native", "destination": "/client-info"},
+    {"id": "settings", "title": "設定", "icon": "settings", "type": "native", "destination": "/settings"},
+    {"id": "logout", "title": "登出", "icon": "logout", "type": "native", "destination": "logout"}
+  ]
+}
