@@ -1,7 +1,7 @@
 {
   "version": 1,
   "items": [
-    {"id": "home", "title": "首頁", "icon": "dashboard", "type": "native", "destination": "/home"},
+    {"id": "home", "title": "首頁.", "icon": "dashboard", "type": "native", "destination": "/home"},
     {"id": "current_location", "title": "目前位置", "icon": "my_location", "type": "native", "destination": "/current-location"},
     {"id": "work_area", "title": "工作區域", "icon": "workspaces", "type": "native", "destination": "/work-area"},
     {"id": "personnel_position", "title": "人員位置", "icon": "groups", "type": "native", "destination": "/personnel-position"},
